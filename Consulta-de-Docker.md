@@ -1,2 +1,2 @@
 # Asignatura: Introducción a la Programación
-Jean Panamito
+## Jean Panamito
