@@ -1,3 +1,6 @@
-# Asignatura: Introducción a la Programación
-## Jean Panamito
-**Contenido**
+## Nombre
+### Jean Panamito
+* Primer ciclo
+* Paralelo A
+* Introducción a la programación
+
